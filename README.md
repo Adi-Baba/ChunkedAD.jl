@@ -16,7 +16,7 @@ Forward-mode AD is efficient for functions `f: R^N -> R^M` where `N` is small. W
 The package can be installed with the Julia package manager. From the Julia REPL, type `]` to enter the Pkg REPL mode and run:
 
 ```
-pkg> add https://github.com/YourGitHubName/ChunkedAD.jl
+pkg> add https://github.com/Adi-Baba/ChunkedAD.jl
 ```
 
 Once the package is registered in the General registry, you will be able to install it via:
