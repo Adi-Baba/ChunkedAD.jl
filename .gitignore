@@ -1,0 +1,19 @@
+# Julia packages
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# Manifest.toml for libraries should not be committed
+Manifest.toml
+
+# Logs
+*.log
+
+# Build artifacts
+/build/
+
+# Documentation build artifacts
+/doc/build/
+
+# Other
+.DS_Store
